@@ -1,0 +1,13 @@
+CASA NOVA - SITE COMPLETO
+
+Como abrir: abra a pasta no VS Code e clique em index.html (ou arraste index.html para o navegador).
+
+Ficheiros:
+- index.html     Pagina principal do site
+- style.css      Estilos (cores no topo, nas variaveis :root)
+- script.js      Galeria, filtros, ampliar fotos e menu (lista FOTOS no topo)
+- video.mp4      Video da secao "Veja a Casa Nova em video"
+- img/           Fotografias da galeria
+- faturacao.html Sistema de faturacao (abre sozinho no navegador)
+
+Mantenha todos os ficheiros na mesma pasta, tal como estao.
